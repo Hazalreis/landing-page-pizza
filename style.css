@@ -1,0 +1,393 @@
+*{
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+    text-decoration: none;
+      font-family: "Nunito", sans-serif;
+  font-optical-sizing: auto;
+  font-weight: 700;
+  font-style: normal;
+}
+
+.header{
+    height: 100vh;
+    width: 100%;
+    position: relative;
+    background-color: #fafaed;
+}
+
+.header::after{
+    content: '';
+    width: 100%;
+    height: 100%;
+    background-color: #ff4e42;
+    position: absolute;
+    clip-path: circle(36% at right 50% );
+    top: 0;
+    left: 0;
+}
+
+.navbar-logo{
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    width: 65%;
+    padding: 20px 30px;
+}
+
+.navbar-logo .logo a{
+    color: #ff4e42;
+    font-size: 30px;
+    letter-spacing: 3px;
+    font-weight: 700;
+}
+
+.logo span{
+    color: #2f3032;
+}
+
+.navbar-logo .navbar{
+    background-color: #fafaf4;
+    border-radius: 15px;
+    padding: 6px;
+    box-shadow: 1px 2px 4px rgba(0,0,0,0.2);
+}
+
+.navbar {
+    display: flex;
+    align-items: center;
+}
+
+.navbar a{  
+  font-size: 19px;
+  color:  #676767;
+  margin: 0 35px;
+
+}
+
+.navbar a:hover{
+    color: #ff4e42;  
+}
+
+.content{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    height: 80%;
+    width: 80%;
+    margin: auto;
+}
+
+.content .text{
+    width: 40%;
+}
+
+.text h2{
+    font-family: "Lilita One", sans-serif ;
+    font-weight: 100;
+    font-style: normal;
+    font-size: 50px;
+}
+
+.text span{
+    font-family: "Lilita One", sans-serif ;
+    font-weight: 100;
+    font-style: normal;
+    color: #ff4e42;
+}
+
+.content .image{
+    width: 40%;
+    z-index: 1;
+}
+
+.content .image img{
+    width: 500px;
+}
+
+.text p{
+    margin-top: 10px;
+}
+
+.text button{
+    padding: 10px;
+    background-color: #ff4e42;
+    border: none;
+    border-radius: 25px;
+    font-size: 18px;
+    margin-top: 20px;
+    cursor: pointer;
+    color: white;
+}
+
+.vegetables{
+    display: flex;
+    z-index: 2;
+}
+
+.vegetables img{
+    width: 50px;
+}
+
+.vegetables div {
+    position: absolute;
+}
+
+.vegetables div:nth-child(1){
+    bottom: 40%;
+    left: 40%;
+}
+
+.vegetables div:nth-child(2){
+    top: 40px;
+    left: 20%;
+}
+
+.vegetables div:nth-child(3){
+    top: 60px;
+    right: 30%;
+}
+
+.vegetables div:nth-child(4){
+    bottom: 60px;
+    right: 60%;
+}
+
+.vegetables div:nth-child(5){
+    top: 20%;
+    left: 10%;    
+}
+
+.vegetables div:nth-child(6){
+    bottom: 60%;
+    right: 70%;
+}
+
+.vegetables div:nth-child(7){
+    bottom: 20%;
+    right: 40%;
+}
+
+.vegetables div:nth-child(8){
+    top: 20%;
+    right: 50%; 
+}
+
+.vegetables div:nth-child(9){
+    bottom: 20%;
+    left: 10%;  
+}
+
+.vegetables div:nth-child(10){
+    bottom: 10%;
+    right: 10%;  
+}
+
+.vegetables div:nth-child(11){
+    top: 10%;
+    right: 10%;  
+}
+
+.vegetables div img {
+    animation: float 5s ease-in-out infinite;
+}
+
+@keyframes float {
+    0%, 100% { transform: translateY(0); }
+    50% { transform: translateY(-10px); }
+
+}
+
+.menu-section{
+    background-color: #fafaed;
+    padding: 40px 0;
+    margin-bottom: 50px;
+}
+
+.menu-section p{
+    font-size: 35px;
+    text-align: center;
+    margin-bottom: 25px;
+}
+
+.containers {
+    width: 90%;
+    max-width: 1200px;
+    margin: auto;
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+    gap: 20px;
+    justify-items: center;
+}
+
+.card {
+    background: #fff;
+    border-radius: 20px;
+    box-shadow: 1px 2px 6px rgba(0, 0, 0, 0.1);
+    cursor: pointer;
+    width: 100%;
+    max-width:320px;
+    text-align: center;
+    padding: 20px;
+    transition: transform 0.3s ease;
+}
+
+.card:hover {
+    transform: translateY(-5px);
+}
+
+.card img {
+    width: 80%;
+    height: auto;
+    display: block;
+    margin: 0 auto 15px;
+}
+
+.card h2 {
+    color: #2f3032;
+    font-size: 26px;
+    margin-bottom: 10px;
+}
+
+.card p{
+    color: #676767;
+    font-size: 13px;
+    margin-bottom: 15px;
+}
+
+.price-pluse {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 0 15px;
+}
+
+.price {
+    color: #2f3032;
+    font-size: 18px;
+}
+
+.pluse a {
+    color: #ff4e42;
+    font-size: 30px;
+}
+
+footer{
+    background-color: #ff4e42;
+    padding: 60px 0;
+}
+
+.footer-container{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.footer-container i{
+    font-size: 30px;
+    color: #fafaed;
+    margin-left: 30px;
+    cursor: pointer;
+}
+
+.footer-navbar{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    margin-top: 30px;
+}
+
+.footer-navbar a{
+    margin-left: 25px;
+    color: #fafaed;
+    font-size: 18px;
+}
+
+.hamburger {
+    display: none;
+    font-size: 28px;
+    cursor: pointer;
+    color: #676767;
+}
+
+/* Content adjustments for smaller screens */
+@media screen and (max-width: 992px) {
+    .navbar-logo {
+        width: 90%;
+        flex-wrap: wrap;
+        justify-content: space-between;
+    }
+
+    .navbar {
+        display: none;
+        width: 100%;
+        flex-direction: column;
+        background-color: #fafaf4;
+        margin-top: 10px;
+        border-radius: 10px;
+    }
+
+    .navbar a {
+        margin: 10px 0;
+        font-size: 18px;
+    }
+
+    .hamburger {
+        display: block;
+    }
+
+    .content {
+        flex-direction: column;
+        text-align: center;
+        width: 90%;
+        height: auto;
+    }
+
+    .content .text, .content .image {
+        width: 100%;
+    }
+
+    .content .image img {
+        width: 250px;
+        max-width: 80%;
+        margin: 0 auto;
+        display: block;
+    }
+
+    .text h2 {
+        font-size: 28px;
+    }
+
+    .text p {
+        font-size: 16px;
+    }
+
+    .text button {
+        padding: 8px 20px;
+        font-size: 16px;
+    }
+
+    /* Vegetables smaller and repositioned */
+    .vegetables img {
+        width: 25px;
+    }
+
+    .vegetables div:nth-child(1){bottom: 80%; left: 30%;}
+    .vegetables div:nth-child(2){top: 10%; left: 20%;}
+    .vegetables div:nth-child(3){top: 15%; right: 20%;}
+    .vegetables div:nth-child(4){bottom: 60%; right: 50%;}
+    .vegetables div:nth-child(5){top: 20%; left: 10%;}
+    .vegetables div:nth-child(6){bottom: 50%; right: 60%;}
+    .vegetables div:nth-child(7){bottom: 30%; right: 40%;}
+    .vegetables div:nth-child(8){top: 20%; right: 40%;}
+    .vegetables div:nth-child(9){bottom: 20%; left: 10%;}
+    .vegetables div:nth-child(10){bottom: 10%; right: 10%;}
+    .vegetables div:nth-child(11){top: 5%; right: 5%;}
+}
+
+/* Mobile very small screens */
+@media screen and (max-width: 576px) {
+    .text h2 {font-size: 22px;}
+    .text p {font-size: 14px;}
+    .content .image img {width: 200px;}
+}
